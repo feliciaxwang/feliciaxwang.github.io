@@ -1,0 +1,47 @@
+# Site built on the Minimal Mistakes theme: https://mmistakes.github.io/minimal-mistakes/
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: default
+
+locale: en-US
+title: felicia wang
+title_separator: "|"
+description: ""   # keep: stops GitHub's metadata plugin from looking up a repo description
+url: "https://feliciaxwang.github.io"
+baseurl: ""
+
+author:
+  name: "felicia wang"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://linkedin.com/in/feliciaxwang"
+
+footer:
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://linkedin.com/in/feliciaxwang"
+
+markdown: kramdown
+# Hide the theme's "Feed" link in the footer
+atom_feed:
+  hide: true
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

@@ -1,0 +1,23 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+$primary-color: #7c3aed;
+$link-color: #6d28d9;
+$link-color-hover: #4c1d95;
+$link-color-visited: #6d28d9;
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+
+// Show the name and page title as plain text, not links
+.author__name a,
+.page__title a,
+.page__footer-copyright a[href="{{ site.url }}"] {
+  pointer-events: none;
+  color: inherit;
+  text-decoration: none;
+}
